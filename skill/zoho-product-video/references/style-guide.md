@@ -1,6 +1,8 @@
 # Product Motion Graphics: Master Style & Content Guide
 
-**Version 3.1 · 2026-11-24 · Based on the approved Zoho Backstage Expo Management launch video (V2), with the AI and Ticketing module videos' decisions**
+**Version 3.2 · 2026-12-04 · Based on the approved Zoho Backstage Expo Management launch video (V2), with the AI and Ticketing module videos' decisions, and the narrated sales-deck video (§13)**
+
+> **What changed in 3.2 (sales deck video, 2026-11-25 to 12-04):** new §13 for videos built from a slide deck plus a recorded voiceover: the deck's own look, a word-synced cursor with a click instead of spotlights, points in the order the narrator says them, every click on the thing named and never covering text, equal list spacing, a click audit of every page before every render, and a player-compatible H.264 stitch. See §13 and §12.
 
 > **What changed in 3.1 (Ticketing video, 2026-11-23/24):** title cards carry a framed slice of a real Backstage screen (§4.4); no callout card at the end of a section, the product shows the result (§6.3); fewer, slower clicks with a cursor-pace guard (§6.2, §5.2); word-synced callouts are timed from a word-level transcript (§5.2); every Export shows a download chip, and all emails share one modern template (§4.5); rail points are one size everywhere and wrap instead of shrinking (§4.1); saves show their new row; drawers fit the box; the admin top bar's mark is bold; live screens are rebuilt in full (§6.2). See §12.
 
@@ -32,6 +34,7 @@ This guide is the shared standard for writing and planning our product motion gr
 10. Reusable Gemini prompt
 11. How the video is built (Remotion)
 12. Decisions log
+13. Deck-built videos: slide deck + recorded voiceover
 
 ---
 
@@ -610,6 +613,29 @@ Everything above is the *what*. The *how* is in `remotion-build.md` next to this
 
 Approved changes, newest first. Each one is already written into the sections above.
 
+**2026-12-04** (Sales deck video, pointer audit and delivery)
+- [Rule] Before every render of a deck video, audit every click on every page, not only the changed ones: `scripts/click-frames.py` stills 8 frames after each click, built into half-scale contact sheets and looked at (81 clicks over 31 pages took two review rounds). A click point is never placed by eye: measure it from `lines.json` (or the logo/button box) and use `endOf()` or a tip derived from it. [Avoid] Hand-typed click coordinates: "Made in India." was clicked 440 px away from its text (page 1) (§13.4).
+- [Rule] A phrase matched against `lines.json` must match the thing named, not a lookalike: the "2018" row click went to a "2018" label on a photo. Use the normalised full line ("2008 → 2018" is `20082018`) or a unique snippet; `lineRect` prefers an exact normalised line match (§13.4).
+- [Rule] Deliver an H.264 file every player opens: High profile, level 4.2, `yuv420p`, bt709 colour tags, `avc1` tag, crf 18 with `-maxrate 25M`, faststart (`scripts/stitch.sh`). The first 1080p60 stitch (crf 16, level 5.0, untagged colour, 322 MB) was reported as not playing. Re-render only the chapters that changed, then re-stitch from the ProRes masters (§13.8).
+- [Rule] When a still or render sits idle with no CPU (it happens on long batches), kill it (`pkill -f click-frames; pkill -f "remotion still"; pkill -f chrome-headless-shell`) and resume from the first unfinished page or chapter; run stills in batches of about 14 pages (§13.8).
+
+**2026-11-27** (Sales deck video, review 4: dimming, spacing, clicks)
+- [Rule] `c.bullet(phrase, page, match, n)` dims `n` rows: use `n = 1` for a one-line-per-point list, otherwise the next row is double-dimmed and the click lands on it. Dim shadow is `0 0 16px 8px` so neighbouring rows don't dim each other (§13.3).
+- [Rule] List points are equally spaced: respace the slide image rows to one pitch (`SPACE` in `scripts/reorder-points.py`, e.g. tops 382, 470, 559, 647) and align odd rows (an "MCP" row nudged by a few px) (§13.5).
+- [Rule] The cursor never covers readable text: bullets are clicked just right of the last line of text, headings just right of the heading, buttons at their lower right; cursor size 1.5 (§13.4).
+- [Rule] On customer-proof pages (logo panels) the click lands just under the customer's or event's logo, not in the gutter and not on the highlight text (§13.4).
+
+**2026-11-26** (Sales deck video, review 2 and 3: cursor)
+- [Rule] A deck video highlights with a cursor and a click, not a spotlight (a dimming spotlight was rejected twice). Lists stay grey until their word is spoken; no added ticks; the click ripple is small and subtle (30 px ring, faint fill, about 0.5 s) (§13.3).
+- [Rule] The cursor waits on an item until its sentence ends, then makes one quick move (about 28 frames) and clicks on the next item's word: `leave = max(previousClick + 6, thisClick - 28)`. Drifting during the sentence was the first review comment (§13.3).
+- [Rule] Points are read in the order the narrator says them. If the slide lists them in another order, reorder the slide's text (text only; the red, green, blue, yellow icons keep their order from the top) with `scripts/reorder-points.py`; originals stay in `public/deck-orig` (§13.5).
+- [Rule] Pointer colour order for four-point lists is red, green, blue, yellow, top to bottom (§13.5).
+
+**2026-11-25** (Sales deck video, intro)
+- [Rule] A video built from a customer deck takes its look from the deck itself, not from the feature-video stage: cream page (#FDF6EB), the leaf strip and diamond corner cut from the deck's own pages, the Backstage logo with its blue rule, heavy black headlines, the deck's colour squares. No indigo title stage, framed admin slices or outline-echo titles in that video. Intro and chapter cards copy pages 10 and 11 of the deck.
+- [Rule] Sales deck: "70k+ event organizers" is shown as "100,000+" on every page (24 banner, 25 to 29 footer), as the user decided (2026-11-25). The deck files are not edited; the one phrase is repainted on the page image in the project (`src/deck/DeckFix.tsx`, originals kept in `public/deck-orig/`) and the user is asked for a corrected deck when one exists.
+- [Rule] When the voiceover and the deck disagree on a figure, the user's decision wins and the deck is not edited by us: ask for the corrected deck page rather than painting over it (sales deck: "100,000+" organizers, 2026-11-25).
+
 **2026-11-24** (Registration video, review 1 and title cards)
 - [Rule] Smooth idle motion: cards and stacks that float or settle use sub-pixel `translate3d` (never `Math.round` on an animated position, never animating `top`/`left`), a slow period (about 7 s) and a few px of amplitude; entrances of text-bearing cards ease out instead of springing with overshoot. Whole-pixel drift stays only for small UI text inside a screen (§6.4). [Avoid] Rounded float values: they step in whole pixels and the cards look like they vibrate.
 - [Rule] The cursor shows a pressed state only for a click (one short ripple). A drag holds the pressed state only when a ghost of the dragged item is visible; a click on a row or button is never "held" for a second (§6.2).
@@ -692,3 +718,46 @@ Approved changes, newest first. Each one is already written into the sections ab
 - Intro: two-line heading; floor plan in spaced booth blocks after a real floor-plan reference, opening large and centred; pains marked in red; the promise fans the modules out of the product card (§4.4, §4.5, §6.6).
 - Motion never freezes during a pause (the scanned badge drifts in from the start) (§5.2).
 
+---
+
+## 13. Deck-built videos: slide deck + recorded voiceover
+
+For a narrated video made from a finished PDF deck and the presenter's recording (the sales deck video: 31 slides, two voice takes, 9:47). Everything below was decided with the owner in review; the working project and commands are in the deck video kit (`PLAYBOOK.md`, `template/`).
+
+### 13.1 Look [Rule]
+- The video takes the **deck's own design** (cream page, brand strip, heavy black headlines), not the feature videos' indigo stage. Intro: light, Backstage logo + rule + a two-line headline. Outro: the shared logo clip (`public/brand/logo-outro.mp4`) after a dip to white; never redraw it.
+- Slides cross-fade over 30 frames with a slow 3 % push; chapters end on a short dip to the page colour. Nothing flashy.
+- Never change the deck's meaning or numbers. List typos, overlapping text and conflicting figures for the owner; a figure is repainted (`DeckFix.tsx`, original kept) only on the owner's decision ("100,000+" for the old "70k+" on every page).
+
+### 13.2 Timeline from the voice [Rule]
+- The voiceover is the clock. Whisper word times (`scripts/vo-words-json.py`) feed `makeCue(words, delay).find(phrase, from)`; a phrase that is missing, or spoken on a later page, fails the bundle. Never nudge by hand: change the phrase and the cue re-times.
+- Pages are listed in the order the narrator reaches them, which is not always the deck order (page 9 was spoken before page 8). A page starts 15 frames before its first words. Several recordings become parts; the next part starts 24 frames after the previous ends. Silent slides hold 360 frames.
+
+### 13.3 Highlights: a cursor, not a spotlight [Rule]
+- Lists and bullets stay **grey until their word is spoken**, then light up. No ticks are added; the deck has its own icons.
+- Every highlight is a **click**: a small ripple (30 px ring, faint fill, about 0.5 s), cursor size 1.5.
+- The cursor **waits on an item until its sentence ends**, then moves once (about 28 frames) and clicks on the next item's word. It never drifts early.
+- `c.bullet(phrase, page, match, n)`: `n` is the number of rows dimmed. Use 1 for one row per point, or the next row is dimmed twice and the click lands on it.
+
+### 13.4 Where the click lands [Rule]
+- **Never on readable text.** Bullet: just right of the last line of text. Heading: just right of it (`endOf(page, match)`). Button or banner: its lower right. Number cards: just right of the number line. Customer-proof pages: just under the customer or event logo.
+- Click points are **measured**, never placed by eye: from `lines.json` boxes, or the button/logo box, through `endOf()` or a tip coordinate computed from it.
+- Match the thing named, not a lookalike: use the normalised full line (`20082018` for "2008 → 2018"). `lineRect` prefers an exact normalised line match.
+- **Audit all clicks on all pages before every render**: `npx remotion bundle src/index.ts`, then `python3 scripts/click-frames.py <pages>` (a still 8 frames after each click in `out/aud/`), then half-scale contact sheets and look at every one. The sales deck needed two rounds to reach 81 right clicks.
+
+### 13.5 Order, colour and spacing of points [Rule]
+- Points follow the order of the script. Reorder the slide's text if needed (`scripts/reorder-points.py`: text only; red, green, blue, yellow icons keep their order from the top; originals in `public/deck-orig`).
+- Lists are equally spaced: respace to one pitch (`SPACE` in the same script) and align odd rows.
+- Audit order with `node scripts/timeline.mjs` (each page's `its` list).
+
+### 13.6 Review loop [Rule]
+- Plan, then frames, then approval, then render. On timestamped feedback fix exactly those points, find the **cause** (say it in the reply, e.g. "n=2 covered two rows"), re-render only the affected chapters, re-stitch, send the file with the change list and where each change shows.
+- Commit after each approved round. Log new decisions in §12 as dated [Rule]s.
+
+### 13.7 Open questions to raise with the owner [Rec]
+- Contradicting figures (6000+ against 12,000+ events), overlapping text on a slide, an old number repeated on several pages, panels narrated in the opposite order to the layout (left/right), a silent outro. Report them; never silently fix.
+
+### 13.8 Rendering and delivery [Rule]
+- Render chapter by chapter to ProRes (`scripts/render-section.sh Ch1 …`, about 5 min per chapter at 1080p60), log to `out/render.log`, stitch (`scripts/stitch.sh`). Always re-bundle before `remotion still/render build …`.
+- The delivered mp4 is H.264 High, level 4.2, `yuv420p`, bt709 tags, `avc1`, crf 18, `-maxrate 25M`, faststart, AAC; about 250 MB for 10 minutes. Ask before dropping to 30 fps.
+- An idle render (no CPU) is killed and resumed; do not wait on it.

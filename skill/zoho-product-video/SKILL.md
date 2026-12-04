@@ -1,6 +1,6 @@
 ---
 name: zoho-product-video
-description: Build a Zoho product launch / feature motion-graphics video in the approved V2 style (Zoho Backstage Expo Management), in code with Remotion, from a voiceover plus the module's UI screens (screenshots, URLs, or an HTML prototype). Use when asked to make, animate, storyboard or render a product module video, a feature section, or a launch video in "our style" / "the Expo style" / "V2 style".
+description: Build a Zoho product launch / feature motion-graphics video in the approved V2 style (Zoho Backstage Expo Management), in code with Remotion, from a voiceover plus the module's UI screens (screenshots, URLs, or an HTML prototype). Also covers narrated slide-deck videos (references/deck-video.md: cursor clicks, pointer placement). Use when asked to make, animate, storyboard or render a product module video, a feature section, or a launch video in "our style" / "the Expo style" / "V2 style".
 ---
 
 # Zoho product video (V2 style)
@@ -13,6 +13,7 @@ Read these before writing anything:
 - `references/remotion-build.md` — how it is built: frame layout, timing system, shared components, rebuilding UI, render and checks, known pitfalls.
 - `references/backstage-ui.md` — measured tokens for Backstage admin screens (fonts, colours, type scale, component metrics).
 - `references/best-practices.md` — the shareable motion playbook (2026-11-24): pacing in frames, easing, zoom rules, title cards, callouts, music, the working loop, and the AI and Ticketing videos' lessons. Where it is newer than the style guide, it wins.
+- `references/deck-video.md` — for a video built from a **PDF deck + recorded voiceover** (not a product-UI rebuild): the deck look, the word-synced cursor and click, **how to place pointers correctly** (measured from `lines.json`, beside text, audited on every page), point order and spacing, delivery encode. Use the kit's `template/` project for that, not `starter/`.
 - `starter/` — a working Remotion project with every shared V2 component and one complete example section. Copy it; don't rebuild the components.
 
 ## Inputs to collect (ask for what's missing; never guess a screen)
