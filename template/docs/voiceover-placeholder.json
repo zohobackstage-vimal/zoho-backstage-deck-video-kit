@@ -1,0 +1,145 @@
+{
+  "note": "Placeholder voice (macOS Rishi) for everything after the real take. Script updated 2026-11-25: pages 8, 16, 23 now narrated; Zoholics Story (page 9) is spoken before the Event ecosystem (page 8); page 10-11 line reworded.",
+  "chunks": [
+    {
+      "id": "p03b",
+      "page": 3,
+      "text": "Above all, your privacy is our absolute priority."
+    },
+    {
+      "id": "p04",
+      "page": 4,
+      "text": "We are able to make these promises because we own and optimize our entire technology stack. We do not rely on third-party public clouds; we build our own hardware, manage our own data centers, and write our own code."
+    },
+    {
+      "id": "p05",
+      "page": 5,
+      "text": "This vertical integration is how we guarantee uncompromising security, privacy, and compliance. We are fully certified across ISO, SOC, GDPR, and HIPAA standards. We never sell your data, and we never show you ads."
+    },
+    {
+      "id": "p06",
+      "page": 6,
+      "text": "If you are an event organizer, you already know that event planning is consistently ranked as the fifth most stressful job in the world. As the legendary basketball coach Dean Smith once said, \"If you treat every situation as a life and death matter, you'll die a lot of times.\""
+    },
+    {
+      "id": "p07",
+      "page": 7,
+      "text": "At Zoho, we understand this stress intimately. Because we don't just build event software; we run one of the largest corporate event programs in the world. Our core team of twenty-five people manages over seven hundred and fifty global events every single year. From strategy and creative design to planning and execution, it is all done one hundred percent in-house."
+    },
+    {
+      "id": "p09",
+      "page": 9,
+      "text": "This wasn't always the case. Back in two thousand and eight, our first user conference, Zoholics, hosted just three hundred people. In the past twenty odd years, we have managed over twelve thousand events globally, ranging from intimate twelve-person roundtables to mega-events with thousands of attendees."
+    },
+    {
+      "id": "p08e",
+      "page": 8,
+      "text": "Today, our event ecosystem spans four distinct categories. We run field marketing events like Zoholics and Discover Zoho for customers, partners, and prospects, alongside advocacy and education programs including community summits and bootcamps. We also execute targeted prospect roadshows across markets which gives our event program the flexibility of point execution, and of course, like any company our size, our internal events range from hackathons to cyclathons. Every single event at Zoho is run in-house."
+    },
+    {
+      "id": "p10",
+      "page": 10,
+      "text": "To scale to this level, we need technology to be a force multiplier. We use our own in-house product, a platform designed by event organizers, for event organizers. We built it, from scratch, ourselves. Welcome to Zoho Backstage."
+    },
+    {
+      "id": "p12",
+      "page": 12,
+      "text": "Backstage is a single, powerful platform that manages the entire lifecycle of your event, before, during, and after."
+    },
+    {
+      "id": "p13",
+      "page": 13,
+      "text": "Every event strives to achieve a seamless attendee experience. Backstage allows you to build stunning, multi-lingual event websites that support over eighty languages, complete with customizable registration forms, RSVP tracking, and real-time page analytics."
+    },
+    {
+      "id": "p14",
+      "page": 14,
+      "text": "Our ticketing engine is built for global commerce. We charge zero percent commission on your ticket sales. You get full support for multi-tier ticket classes, promo codes, tax-enabled ticketing, and integrations with all major payment gateways."
+    },
+    {
+      "id": "p15",
+      "page": 15,
+      "text": "When event day arrives, the first impression is everything. Backstage delivers touchless QR-code check-ins, on-demand badge printing which is backed by an intuitive badge builder. You can even set up access zones to securely manage VIP and backstage areas, and gather zonal attendance data."
+    },
+    {
+      "id": "p16",
+      "page": 16,
+      "text": "On the ground, Zoho Backstage delivers a dedicated mobile experience for attendees, organizers, and exhibitors. Attendees access check-in details, favorites, and calendar sync, while using built-in networking, chat and meeting booking, gamification, and an event gallery with AI face search. Organizers run the floor with kiosk mode, offline check-in, on-demand badge printing, live ticket and registration tracking, and zone-level flow analytics. Exhibitors manage their booths and team members while handling offline lead scanning, lead qualification, and real-time lead insights directly from their phones."
+    },
+    {
+      "id": "p17",
+      "page": 17,
+      "text": "Throughout the event journey, keep your attendees informed with multi-channel communication. Send targeted emails, trigger live mobile announcements, and utilize our native WhatsApp integration to ensure your messages are seen instantly."
+    },
+    {
+      "id": "p18",
+      "page": 18,
+      "text": "Behind the scenes, Backstage provides powerful analytics. Track live check-in flows, monitor top-performing sessions, and gauge attendee sentiment in real-time, allowing you to adapt on the fly. With MCP, you can connect with Backstage and work in the AI tool you are familiar with."
+    },
+    {
+      "id": "p19",
+      "page": 19,
+      "text": "For trade shows and sponsorships, our Expo Module is a game changer. We offer a powerful 3D Floor Planner that lets you visualize your venue and sell booths effortlessly. Exhibitors get their own dedicated portal and a mobile lead retrieval app to scan and qualify leads right on the show floor."
+    },
+    {
+      "id": "p20",
+      "page": 20,
+      "text": "If you run academic or association events, our Abstract Management system handles everything from call-for-papers and peer reviews, to session scheduling and automated certificate generation."
+    },
+    {
+      "id": "p21",
+      "page": 21,
+      "text": "We've also infused Backstage with practical Artificial Intelligence. Use Zia, our AI assistant, to generate content, summarize text, or help attendees navigate the event. We even feature AI-assisted matchmaking and automated face-search in the photo gallery, an AI chatbot for your website, and design and content assistance built into the product."
+    },
+    {
+      "id": "p22",
+      "page": 22,
+      "text": "And whether your audience is in the room or across the globe, our built-in webcasting studio ensures your hybrid events run flawlessly, complete with live Q and A and interactive polling."
+    },
+    {
+      "id": "p23",
+      "page": 23,
+      "text": "Zoho Backstage connects directly into the software and on-site hardware your team relies on. Across the Zoho ecosystem, it integrates natively with Zoho CRM, Campaigns, SalesIQ, PageSense, Meeting, and Flow, alongside third-party platforms like WhatsApp, Zoom, Zapier, and Google Analytics. On event day, we extend that connectivity to physical operations through printer partnerships with Zebra Technologies and Sunmi, as well as hardware rental partnerships with Sprintr and Choose 2 Rent."
+    },
+    {
+      "id": "p24",
+      "page": 24,
+      "text": "Today, Zoho Backstage is the trusted engine behind more than hundred thousand event organizers worldwide, spanning enterprise corporations, universities, and governments."
+    },
+    {
+      "id": "p25",
+      "page": 25,
+      "text": "In India, organizations like T i E Global use Backstage to manage over sixty chapters and thousands of events from a single centralized platform, while B to B Marketing Unboxed streamlines flexible ticketing and live badge printing."
+    },
+    {
+      "id": "p26",
+      "page": 26,
+      "text": "In the Middle East and Africa, the Africa Trade Expo processed over three thousand leads and enabled ten thousand mobile app connections in just five hours. Meanwhile, MECS R achieved a seventy-five percent faster check-in rate using our smart zoning and digital badging."
+    },
+    {
+      "id": "p27",
+      "page": 27,
+      "text": "In North America, Make dot co utilized Backstage to manage nineteen thousand attendees and over two hundred and sixty exhibitors, driving massive engagement through our interactive exhibitor listings and zone-based tracking this year."
+    },
+    {
+      "id": "p28",
+      "page": 28,
+      "text": "In Europe, Action Coach achieved an eighty percent mobile app engagement rate, scanning in over one thousand attendees in just forty-five minutes. Trail Events leverages our platform to seamlessly run over two hundred and fifty complex, multi-ticket races across the U K."
+    },
+    {
+      "id": "p29",
+      "page": 29,
+      "text": "And in Australia and New Zealand, Business N Z and the A N Z School of Government rely on Backstage to deliver consistent, highly branded experiences across hundreds of virtual, hybrid, and in-person sessions."
+    },
+    {
+      "id": "p30",
+      "page": 30,
+      "text": "So, why choose Zoho Backstage? First, we are shaped by experience. We ran over six hundred of our own events last year alone. We build the features we actually need on the ground. Second, we are grounded in trust. As our CEO Sridhar Vembu says, we don't measure success just in numbers, but in the positive impact we have on our ecosystem. And finally, we offer the Jumpstart Advantage. We don't just sell you software; we offer end-to-end setup, premium support, and on-site expert teams to ensure your event is a triumph."
+    },
+    {
+      "id": "p31",
+      "page": 31,
+      "text": "Thank you for your time today. If you are ready to elevate your event experience, please reach out to us at sales at zoho backstage dot com. We look forward to building something great together."
+    }
+  ]
+}

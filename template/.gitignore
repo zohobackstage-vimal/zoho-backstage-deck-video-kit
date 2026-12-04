@@ -1,0 +1,8 @@
+node_modules
+build
+out/sections
+out/review
+out/*.mp4
+out/check
+out/render.log
+out/stitch.log

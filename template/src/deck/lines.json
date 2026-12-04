@@ -1,0 +1,2274 @@
+{
+ "1": [
+  {
+   "h": 85,
+   "t": "60+",
+   "w": 168,
+   "x": 177,
+   "y": 375
+  },
+  {
+   "h": 37,
+   "t": "APPS",
+   "w": 97,
+   "x": 185,
+   "y": 455
+  },
+  {
+   "h": 85,
+   "t": "30+",
+   "w": 165,
+   "x": 106,
+   "y": 706
+  },
+  {
+   "h": 37,
+   "t": "YEARS",
+   "w": 121,
+   "x": 110,
+   "y": 786
+  },
+  {
+   "h": 121,
+   "t": "150+ 130+",
+   "w": 936,
+   "x": 441,
+   "y": 60
+  },
+  {
+   "h": 37,
+   "t": "MILLION USERS",
+   "w": 287,
+   "x": 1134,
+   "y": 141
+  },
+  {
+   "h": 37,
+   "t": "COUNTRIES",
+   "w": 218,
+   "x": 446,
+   "y": 183
+  },
+  {
+   "h": 85,
+   "t": "18K+",
+   "w": 204,
+   "x": 1549,
+   "y": 354
+  },
+  {
+   "h": 32,
+   "t": "EMPLOYEES",
+   "w": 191,
+   "x": 1567,
+   "y": 432
+  },
+  {
+   "h": 37,
+   "t": "CONNECTED",
+   "w": 238,
+   "x": 1657,
+   "y": 678
+  },
+  {
+   "h": 37,
+   "t": "ECOSYSTEM",
+   "w": 227,
+   "x": 1657,
+   "y": 723
+  },
+  {
+   "h": 32,
+   "t": "Made in India.",
+   "w": 217,
+   "x": 446,
+   "y": 979
+  },
+  {
+   "h": 32,
+   "t": "Made for the world.",
+   "w": 301,
+   "x": 1229,
+   "y": 979
+  }
+ ],
+ "2": [],
+ "3": [
+  {
+   "h": 74,
+   "t": "Business Software. Our Craft. Our Passion.",
+   "w": 1535,
+   "x": 192,
+   "y": 155
+  },
+  {
+   "h": 53,
+   "t": "Who are we?",
+   "w": 326,
+   "x": 200,
+   "y": 290
+  },
+  {
+   "h": 37,
+   "t": "A private company with a public vision",
+   "w": 667,
+   "x": 250,
+   "y": 469
+  },
+  {
+   "h": 37,
+   "t": "Yourprivacy is our priority",
+   "w": 452,
+   "x": 250,
+   "y": 901
+  },
+  {
+   "h": 37,
+   "t": "Committed to continuous product",
+   "w": 600,
+   "x": 250,
+   "y": 585
+  },
+  {
+   "h": 37,
+   "t": "developmentand innovation",
+   "w": 498,
+   "x": 250,
+   "y": 630
+  },
+  {
+   "h": 37,
+   "t": "Dedicated to our customers,",
+   "w": 498,
+   "x": 250,
+   "y": 743
+  },
+  {
+   "h": 37,
+   "t": "communities, and employees",
+   "w": 509,
+   "x": 250,
+   "y": 788
+  }
+ ],
+ "4": [
+  {
+   "h": 74,
+   "t": "We optimize the full stack",
+   "w": 916,
+   "x": 92,
+   "y": 470
+  },
+  {
+   "h": 74,
+   "t": "Todeliver better tech.",
+   "w": 756,
+   "x": 92,
+   "y": 560
+  }
+ ],
+ "5": [
+  {
+   "h": 64,
+   "t": "Zoho's promise",
+   "w": 477,
+   "x": 200,
+   "y": 104
+  },
+  {
+   "h": 37,
+   "t": "Security Privacy Compliance",
+   "w": 1383,
+   "x": 283,
+   "y": 302
+  }
+ ],
+ "6": [
+  {
+   "h": 69,
+   "t": "\u0000\u0000E\u0000v\u0000e\u0000n\u0000tPlanning - 5th most",
+   "w": 831,
+   "x": 579,
+   "y": 277
+  },
+  {
+   "h": 69,
+   "t": "stressful job in the world.",
+   "w": 841,
+   "x": 565,
+   "y": 360
+  },
+  {
+   "h": 48,
+   "t": "\u0000\u0000I\u0000fyou treat every \u0000s\u0000i\u0000t\u0000u\u0000a\u0000t\u0000i\u0000o\u0000n (\u0000a\u0000s",
+   "w": 756,
+   "x": 627,
+   "y": 613
+  },
+  {
+   "h": 48,
+   "t": "a life and death ma\u0000t\u0000t\u0000e\u0000r\u0000, (",
+   "w": 559,
+   "x": 620,
+   "y": 671
+  },
+  {
+   "h": 48,
+   "t": "you'll die a lot of \u0000t\u0000i\u0000m\u0000e (",
+   "w": 517,
+   "x": 620,
+   "y": 728
+  },
+  {
+   "h": 48,
+   "t": "- Dean Smith",
+   "w": 276,
+   "x": 1038,
+   "y": 806
+  }
+ ],
+ "7": [
+  {
+   "h": 74,
+   "t": "Zoho Events Team",
+   "w": 663,
+   "x": 1052,
+   "y": 115
+  },
+  {
+   "h": 37,
+   "t": "750+ Events per year",
+   "w": 377,
+   "x": 1108,
+   "y": 495
+  },
+  {
+   "h": 26,
+   "t": "Workshops, Meetups, Summits, User Conferences",
+   "w": 616,
+   "x": 1111,
+   "y": 547
+  },
+  {
+   "h": 37,
+   "t": "25 Member team",
+   "w": 305,
+   "x": 1119,
+   "y": 290
+  },
+  {
+   "h": 26,
+   "t": "Delivering outsized impact",
+   "w": 329,
+   "x": 1122,
+   "y": 342
+  },
+  {
+   "h": 37,
+   "t": "12,000+ Events managed over",
+   "w": 545,
+   "x": 1120,
+   "y": 681
+  },
+  {
+   "h": 37,
+   "t": "the years",
+   "w": 165,
+   "x": 1120,
+   "y": 728
+  },
+  {
+   "h": 37,
+   "t": "100% in-House",
+   "w": 273,
+   "x": 1126,
+   "y": 863
+  },
+  {
+   "h": 26,
+   "t": "Strategy,creative & design, planning & execution",
+   "w": 604,
+   "x": 1126,
+   "y": 925
+  }
+ ],
+ "8": [
+  {
+   "h": 74,
+   "t": "Event ecosystem",
+   "w": 617,
+   "x": 92,
+   "y": 76
+  },
+  {
+   "h": 37,
+   "t": "Field marketing events",
+   "w": 408,
+   "x": 190,
+   "y": 324
+  },
+  {
+   "h": 26,
+   "t": "Customers, partners, prospects",
+   "w": 389,
+   "x": 190,
+   "y": 379
+  },
+  {
+   "h": 37,
+   "t": "Advocacy and Education",
+   "w": 446,
+   "x": 190,
+   "y": 470
+  },
+  {
+   "h": 26,
+   "t": "Customers, prospects, analysts",
+   "w": 390,
+   "x": 190,
+   "y": 524
+  },
+  {
+   "h": 37,
+   "t": "Prospect events",
+   "w": 290,
+   "x": 201,
+   "y": 653
+  },
+  {
+   "h": 26,
+   "t": "Prospects, roadshows,",
+   "w": 279,
+   "x": 201,
+   "y": 697
+  },
+  {
+   "h": 37,
+   "t": "Internal events",
+   "w": 269,
+   "x": 198,
+   "y": 834
+  },
+  {
+   "h": 26,
+   "t": "Hackathons, employee",
+   "w": 283,
+   "x": 198,
+   "y": 878
+  },
+  {
+   "h": 26,
+   "t": "engagement",
+   "w": 160,
+   "x": 198,
+   "y": 911
+  },
+  {
+   "h": 32,
+   "t": "SOCIAL",
+   "w": 118,
+   "x": 1091,
+   "y": 464
+  }
+ ],
+ "9": [
+  {
+   "h": 74,
+   "t": "The Zoholics Story",
+   "w": 673,
+   "x": 134,
+   "y": 109
+  },
+  {
+   "h": 32,
+   "t": "1996 !\u2019 2008",
+   "w": 201,
+   "x": 252,
+   "y": 289
+  },
+  {
+   "h": 26,
+   "t": "Building products, meeting customers",
+   "w": 481,
+   "x": 255,
+   "y": 342
+  },
+  {
+   "h": 26,
+   "t": "organically.Marketing optional.",
+   "w": 397,
+   "x": 255,
+   "y": 376
+  },
+  {
+   "h": 32,
+   "t": "2008: First Zoholics",
+   "w": 309,
+   "x": 251,
+   "y": 489
+  },
+  {
+   "h": 26,
+   "t": "~300 people. Small. Formalized. A beginning.",
+   "w": 571,
+   "x": 254,
+   "y": 542
+  },
+  {
+   "h": 32,
+   "t": "2008 !\u2019 2018",
+   "w": 201,
+   "x": 251,
+   "y": 672
+  },
+  {
+   "h": 26,
+   "t": "Explosive demand. Experimentation- different",
+   "w": 583,
+   "x": 254,
+   "y": 727
+  },
+  {
+   "h": 26,
+   "t": "formats, regions, scale.",
+   "w": 290,
+   "x": 254,
+   "y": 760
+  },
+  {
+   "h": 32,
+   "t": "Today",
+   "w": 98,
+   "x": 252,
+   "y": 866
+  },
+  {
+   "h": 26,
+   "t": "750+ events/year. 50,000+ customers. Embedded",
+   "w": 635,
+   "x": 255,
+   "y": 919
+  },
+  {
+   "h": 26,
+   "t": "understanding,process. Ranging from 12 to 1800.",
+   "w": 622,
+   "x": 255,
+   "y": 953
+  },
+  {
+   "h": 37,
+   "t": "2008",
+   "w": 86,
+   "x": 1632,
+   "y": 330
+  },
+  {
+   "h": 37,
+   "t": "2018",
+   "w": 86,
+   "x": 1714,
+   "y": 612
+  }
+ ],
+ "10": [
+  {
+   "h": 85,
+   "t": "Technologyas the",
+   "w": 736,
+   "x": 592,
+   "y": 403
+  },
+  {
+   "h": 85,
+   "t": "Multiplier",
+   "w": 402,
+   "x": 760,
+   "y": 505
+  }
+ ],
+ "11": [
+  {
+   "h": 74,
+   "t": "Designed by Event Organisers,",
+   "w": 1113,
+   "x": 403,
+   "y": 528
+  },
+  {
+   "h": 74,
+   "t": "for Event Organisers",
+   "w": 744,
+   "x": 588,
+   "y": 618
+  }
+ ],
+ "12": [
+  {
+   "h": 46,
+   "t": "Before event On event After event",
+   "w": 1386,
+   "x": 207,
+   "y": 267
+  },
+  {
+   "h": 37,
+   "t": "Website builder",
+   "w": 272,
+   "x": 204,
+   "y": 417
+  },
+  {
+   "h": 37,
+   "t": "Check-in & badging",
+   "w": 345,
+   "x": 732,
+   "y": 415
+  },
+  {
+   "h": 37,
+   "t": "Analytics & Reports",
+   "w": 337,
+   "x": 1313,
+   "y": 415
+  },
+  {
+   "h": 37,
+   "t": "Registration & RSVP",
+   "w": 346,
+   "x": 167,
+   "y": 537
+  },
+  {
+   "h": 37,
+   "t": "Webcasting",
+   "w": 208,
+   "x": 803,
+   "y": 534
+  },
+  {
+   "h": 37,
+   "t": "EngagementToolkit",
+   "w": 352,
+   "x": 1308,
+   "y": 534
+  },
+  {
+   "h": 37,
+   "t": "Ticketing",
+   "w": 161,
+   "x": 259,
+   "y": 649
+  },
+  {
+   "h": 37,
+   "t": "Lead capture",
+   "w": 227,
+   "x": 793,
+   "y": 647
+  },
+  {
+   "h": 37,
+   "t": "Certificate Builder",
+   "w": 315,
+   "x": 1322,
+   "y": 647
+  },
+  {
+   "h": 37,
+   "t": "Sponsorships",
+   "w": 238,
+   "x": 220,
+   "y": 768
+  },
+  {
+   "h": 37,
+   "t": "AI-powered networking",
+   "w": 408,
+   "x": 702,
+   "y": 766
+  },
+  {
+   "h": 37,
+   "t": "AI-powered gallery",
+   "w": 326,
+   "x": 1318,
+   "y": 766
+  },
+  {
+   "h": 45,
+   "t": "Floor Planner Mobile App WhatsApp messages",
+   "w": 1432,
+   "x": 224,
+   "y": 894
+  }
+ ],
+ "13": [
+  {
+   "h": 320,
+   "t": "1Registration",
+   "w": 450,
+   "x": 40,
+   "y": 78
+  },
+  {
+   "h": 37,
+   "t": "MultilingualWebsite",
+   "w": 363,
+   "x": 152,
+   "y": 382
+  },
+  {
+   "h": 37,
+   "t": "\u0000\u0000S\u0000e\u0000a\u0000m\u0000l\u0000e\u0000s\u0000sRegistration",
+   "w": 383,
+   "x": 161,
+   "y": 482
+  },
+  {
+   "h": 37,
+   "t": "collection",
+   "w": 178,
+   "x": 152,
+   "y": 529
+  },
+  {
+   "h": 37,
+   "t": "RSVP",
+   "w": 95,
+   "x": 152,
+   "y": 627
+  },
+  {
+   "h": 37,
+   "t": "Analytics",
+   "w": 165,
+   "x": 152,
+   "y": 727
+  },
+  {
+   "h": 85,
+   "t": "80+",
+   "w": 163,
+   "x": 759,
+   "y": 839
+  },
+  {
+   "h": 42,
+   "t": "Languages",
+   "w": 220,
+   "x": 710,
+   "y": 912
+  }
+ ],
+ "14": [
+  {
+   "h": 320,
+   "t": "2Ticketing",
+   "w": 371,
+   "x": 40,
+   "y": 78
+  },
+  {
+   "h": 37,
+   "t": "0% Commission",
+   "w": 288,
+   "x": 152,
+   "y": 382
+  },
+  {
+   "h": 37,
+   "t": "Payment Options",
+   "w": 306,
+   "x": 152,
+   "y": 559
+  },
+  {
+   "h": 37,
+   "t": "Tax-EnabledTicketing",
+   "w": 389,
+   "x": 152,
+   "y": 470
+  },
+  {
+   "h": 37,
+   "t": "Sales Dashboard",
+   "w": 298,
+   "x": 152,
+   "y": 647
+  },
+  {
+   "h": 62,
+   "t": "%",
+   "w": 56,
+   "x": 845,
+   "y": 518
+  }
+ ],
+ "15": [
+  {
+   "h": 320,
+   "t": "3Check-in &",
+   "w": 463,
+   "x": 40,
+   "y": 78
+  },
+  {
+   "h": 53,
+   "t": "Badges",
+   "w": 195,
+   "x": 223,
+   "y": 255
+  },
+  {
+   "h": 37,
+   "t": "TouchlessCheck-in",
+   "w": 347,
+   "x": 152,
+   "y": 382
+  },
+  {
+   "h": 37,
+   "t": "On Demand Printing",
+   "w": 361,
+   "x": 152,
+   "y": 470
+  },
+  {
+   "h": 37,
+   "t": "Badge Builder",
+   "w": 251,
+   "x": 152,
+   "y": 559
+  },
+  {
+   "h": 37,
+   "t": "Zones",
+   "w": 108,
+   "x": 152,
+   "y": 647
+  }
+ ],
+ "16": [
+  {
+   "h": 320,
+   "t": "4Mobile app",
+   "w": 488,
+   "x": 40,
+   "y": 78
+  },
+  {
+   "h": 53,
+   "t": "experience",
+   "w": 292,
+   "x": 239,
+   "y": 282
+  },
+  {
+   "h": 32,
+   "t": "Attendee application",
+   "w": 321,
+   "x": 152,
+   "y": 532
+  },
+  {
+   "h": 32,
+   "t": "Organiser application",
+   "w": 331,
+   "x": 152,
+   "y": 618
+  },
+  {
+   "h": 32,
+   "t": "Exhibitor experience",
+   "w": 318,
+   "x": 152,
+   "y": 705
+  },
+  {
+   "h": 42,
+   "t": "Attendee",
+   "w": 193,
+   "x": 1501,
+   "y": 78
+  },
+  {
+   "h": 26,
+   "t": "Check-in information, favourites,",
+   "w": 411,
+   "x": 1390,
+   "y": 168
+  },
+  {
+   "h": 26,
+   "t": "calendar sync, networking, chat",
+   "w": 400,
+   "x": 1390,
+   "y": 203
+  },
+  {
+   "h": 26,
+   "t": "& meeting booking, gallery with",
+   "w": 399,
+   "x": 1390,
+   "y": 238
+  },
+  {
+   "h": 26,
+   "t": "AI face search, gamification.",
+   "w": 356,
+   "x": 1390,
+   "y": 274
+  },
+  {
+   "h": 42,
+   "t": "Organiser",
+   "w": 207,
+   "x": 1498,
+   "y": 387
+  },
+  {
+   "h": 26,
+   "t": "Kiosk-mode, offline check-in,",
+   "w": 368,
+   "x": 1380,
+   "y": 502
+  },
+  {
+   "h": 26,
+   "t": "on-demandbadge printing, live",
+   "w": 396,
+   "x": 1380,
+   "y": 537
+  },
+  {
+   "h": 26,
+   "t": "ticket, registration and check-in",
+   "w": 396,
+   "x": 1380,
+   "y": 572
+  },
+  {
+   "h": 26,
+   "t": "tracking, zone-level flow analytics.",
+   "w": 431,
+   "x": 1380,
+   "y": 607
+  },
+  {
+   "h": 42,
+   "t": "Exhibitor",
+   "w": 190,
+   "x": 1495,
+   "y": 724
+  },
+  {
+   "h": 26,
+   "t": "Booth & member management,",
+   "w": 395,
+   "x": 1387,
+   "y": 831
+  },
+  {
+   "h": 26,
+   "t": "offline lead scanning, lead",
+   "w": 329,
+   "x": 1387,
+   "y": 866
+  },
+  {
+   "h": 26,
+   "t": "qualification, real-time lead",
+   "w": 342,
+   "x": 1387,
+   "y": 901
+  },
+  {
+   "h": 26,
+   "t": "insight.",
+   "w": 95,
+   "x": 1387,
+   "y": 937
+  }
+ ],
+ "17": [
+  {
+   "h": 320,
+   "t": "5Communication",
+   "w": 559,
+   "x": 40,
+   "y": 78
+  },
+  {
+   "h": 37,
+   "t": "Promote",
+   "w": 154,
+   "x": 152,
+   "y": 382
+  },
+  {
+   "h": 37,
+   "t": "Emails",
+   "w": 117,
+   "x": 152,
+   "y": 470
+  },
+  {
+   "h": 37,
+   "t": "WhatsApp",
+   "w": 188,
+   "x": 152,
+   "y": 647
+  },
+  {
+   "h": 37,
+   "t": "Announcements",
+   "w": 297,
+   "x": 152,
+   "y": 559
+  }
+ ],
+ "18": [
+  {
+   "h": 320,
+   "t": "6Analytics & MCP",
+   "w": 562,
+   "x": 40,
+   "y": 78
+  },
+  {
+   "h": 37,
+   "t": "Registrations",
+   "w": 235,
+   "x": 152,
+   "y": 446
+  },
+  {
+   "h": 37,
+   "t": "Event Attendance",
+   "w": 317,
+   "x": 152,
+   "y": 537
+  },
+  {
+   "h": 37,
+   "t": "Attendee Sentiment",
+   "w": 358,
+   "x": 152,
+   "y": 628
+  },
+  {
+   "h": 37,
+   "t": "MCP",
+   "w": 84,
+   "x": 152,
+   "y": 719
+  },
+  {
+   "h": 121,
+   "t": "49MCP actions live today (event",
+   "w": 534,
+   "x": 774,
+   "y": 826
+  },
+  {
+   "h": 26,
+   "t": "creation through attendee",
+   "w": 324,
+   "x": 947,
+   "y": 862
+  },
+  {
+   "h": 26,
+   "t": "management)",
+   "w": 175,
+   "x": 947,
+   "y": 899
+  }
+ ],
+ "19": [
+  {
+   "h": 320,
+   "t": "7Expo Module",
+   "w": 471,
+   "x": 40,
+   "y": 78
+  },
+  {
+   "h": 37,
+   "t": "3D Floor Planner",
+   "w": 294,
+   "x": 152,
+   "y": 382
+  },
+  {
+   "h": 37,
+   "t": "Exhibitor Management",
+   "w": 407,
+   "x": 152,
+   "y": 470
+  },
+  {
+   "h": 37,
+   "t": "Exhibitor Portal",
+   "w": 274,
+   "x": 152,
+   "y": 559
+  },
+  {
+   "h": 37,
+   "t": "Lead Capture",
+   "w": 240,
+   "x": 152,
+   "y": 647
+  }
+ ],
+ "20": [
+  {
+   "h": 320,
+   "t": "8Abstract",
+   "w": 330,
+   "x": 40,
+   "y": 78
+  },
+  {
+   "h": 53,
+   "t": "Management",
+   "w": 344,
+   "x": 149,
+   "y": 243
+  },
+  {
+   "h": 37,
+   "t": "Submission",
+   "w": 209,
+   "x": 152,
+   "y": 382
+  },
+  {
+   "h": 37,
+   "t": "Reviews",
+   "w": 146,
+   "x": 152,
+   "y": 470
+  },
+  {
+   "h": 37,
+   "t": "Sessions",
+   "w": 157,
+   "x": 152,
+   "y": 559
+  },
+  {
+   "h": 37,
+   "t": "Certificates",
+   "w": 207,
+   "x": 150,
+   "y": 647
+  }
+ ],
+ "21": [
+  {
+   "h": 320,
+   "t": "9AI tools",
+   "w": 316,
+   "x": 40,
+   "y": 78
+  },
+  {
+   "h": 37,
+   "t": "Matchmaking",
+   "w": 246,
+   "x": 152,
+   "y": 470
+  },
+  {
+   "h": 37,
+   "t": "Face search & NSFW",
+   "w": 361,
+   "x": 152,
+   "y": 559
+  },
+  {
+   "h": 37,
+   "t": "Create & Assist",
+   "w": 266,
+   "x": 152,
+   "y": 382
+  },
+  {
+   "h": 37,
+   "t": "MCP",
+   "w": 84,
+   "x": 152,
+   "y": 647
+  }
+ ],
+ "22": [
+  {
+   "h": 74,
+   "t": "Hybrid Events",
+   "w": 513,
+   "x": 117,
+   "y": 153
+  }
+ ],
+ "23": [
+  {
+   "h": 38,
+   "t": "Integrations Printer partnerships",
+   "w": 1160,
+   "x": 394,
+   "y": 161
+  },
+  {
+   "h": 37,
+   "t": "Zoho products",
+   "w": 263,
+   "x": 373,
+   "y": 301
+  },
+  {
+   "h": 37,
+   "t": "Hardware Rental Partnerships",
+   "w": 519,
+   "x": 1119,
+   "y": 598
+  },
+  {
+   "h": 37,
+   "t": "Third party",
+   "w": 198,
+   "x": 402,
+   "y": 620
+  }
+ ],
+ "24": [],
+ "25": [
+  {
+   "h": 48,
+   "t": "India",
+   "w": 122,
+   "x": 898,
+   "y": 15
+  },
+  {
+   "h": 37,
+   "t": "Highlights",
+   "w": 188,
+   "x": 90,
+   "y": 120
+  },
+  {
+   "h": 26,
+   "t": "TotalChapters: 60+",
+   "w": 243,
+   "x": 146,
+   "y": 199
+  },
+  {
+   "h": 26,
+   "t": "Events run on Backstage: 2280+",
+   "w": 394,
+   "x": 146,
+   "y": 240
+  },
+  {
+   "h": 37,
+   "t": "Highlights",
+   "w": 188,
+   "x": 1037,
+   "y": 120
+  },
+  {
+   "h": 26,
+   "t": "Totalattendees: 380+",
+   "w": 269,
+   "x": 1096,
+   "y": 208
+  },
+  {
+   "h": 26,
+   "t": "Exhibitors: 9",
+   "w": 155,
+   "x": 1096,
+   "y": 251
+  },
+  {
+   "h": 26,
+   "t": "Leads scanner: 281",
+   "w": 234,
+   "x": 1096,
+   "y": 295
+  },
+  {
+   "h": 37,
+   "t": "Impact with Zoho Backstage:",
+   "w": 521,
+   "x": 91,
+   "y": 358
+  },
+  {
+   "h": 26,
+   "t": "60+ chapters managed under one platform,",
+   "w": 538,
+   "x": 146,
+   "y": 436
+  },
+  {
+   "h": 26,
+   "t": "each with their own space, team, and events.",
+   "w": 552,
+   "x": 146,
+   "y": 468
+  },
+  {
+   "h": 26,
+   "t": "2,280+ events hosted with Zoho Backstage",
+   "w": 527,
+   "x": 146,
+   "y": 538
+  },
+  {
+   "h": 26,
+   "t": "powering event websites & registrations",
+   "w": 494,
+   "x": 146,
+   "y": 570
+  },
+  {
+   "h": 26,
+   "t": "Centralized communicationacross",
+   "w": 430,
+   "x": 146,
+   "y": 634
+  },
+  {
+   "h": 26,
+   "t": "email & mobile for global consistency",
+   "w": 461,
+   "x": 146,
+   "y": 666
+  },
+  {
+   "h": 26,
+   "t": "One ecosystem that keeps chapters,",
+   "w": 448,
+   "x": 146,
+   "y": 730
+  },
+  {
+   "h": 26,
+   "t": "organizers & attendees connected",
+   "w": 425,
+   "x": 146,
+   "y": 762
+  },
+  {
+   "h": 37,
+   "t": "Impact with Zoho Backstage:",
+   "w": 521,
+   "x": 1037,
+   "y": 388
+  },
+  {
+   "h": 26,
+   "t": "Flexible ticketing with 7+ classes, access codes",
+   "w": 576,
+   "x": 1096,
+   "y": 454
+  },
+  {
+   "h": 26,
+   "t": "& registration approvals",
+   "w": 294,
+   "x": 1096,
+   "y": 486
+  },
+  {
+   "h": 26,
+   "t": "Easy check-ins with live badge",
+   "w": 373,
+   "x": 1096,
+   "y": 550
+  },
+  {
+   "h": 26,
+   "t": "printing & onsite assistance",
+   "w": 339,
+   "x": 1096,
+   "y": 582
+  },
+  {
+   "h": 26,
+   "t": "Unified communicationthrough email",
+   "w": 469,
+   "x": 1096,
+   "y": 646
+  },
+  {
+   "h": 26,
+   "t": "& WhatsApp",
+   "w": 155,
+   "x": 1096,
+   "y": 678
+  },
+  {
+   "h": 26,
+   "t": "Engaged attendees via custom app",
+   "w": 434,
+   "x": 1096,
+   "y": 742
+  },
+  {
+   "h": 26,
+   "t": "& lead capture",
+   "w": 179,
+   "x": 1096,
+   "y": 774
+  },
+  {
+   "h": 32,
+   "t": "TrustedBy",
+   "w": 165,
+   "x": 87,
+   "y": 937
+  },
+  {
+   "h": 32,
+   "t": "70k+ event organisers from",
+   "w": 421,
+   "x": 87,
+   "y": 983
+  }
+ ],
+ "26": [
+  {
+   "h": 48,
+   "t": "MEA",
+   "w": 106,
+   "x": 906,
+   "y": 15
+  },
+  {
+   "h": 37,
+   "t": "Highlights",
+   "w": 188,
+   "x": 90,
+   "y": 120
+  },
+  {
+   "h": 26,
+   "t": "Hosted on Backstage: 11 events",
+   "w": 384,
+   "x": 146,
+   "y": 199
+  },
+  {
+   "h": 26,
+   "t": "Attendees: 7,000+",
+   "w": 228,
+   "x": 146,
+   "y": 240
+  },
+  {
+   "h": 37,
+   "t": "Highlights",
+   "w": 188,
+   "x": 1037,
+   "y": 120
+  },
+  {
+   "h": 26,
+   "t": "Totalattendees: 6000+",
+   "w": 290,
+   "x": 1096,
+   "y": 208
+  },
+  {
+   "h": 26,
+   "t": "Exhibitors: 220+",
+   "w": 201,
+   "x": 1096,
+   "y": 251
+  },
+  {
+   "h": 26,
+   "t": "Leads scanned: 1000+",
+   "w": 279,
+   "x": 1096,
+   "y": 295
+  },
+  {
+   "h": 37,
+   "t": "Impact with Zoho Backstage:",
+   "w": 521,
+   "x": 91,
+   "y": 358
+  },
+  {
+   "h": 26,
+   "t": "75% faster check-in with proprietary live & digital badging.",
+   "w": 715,
+   "x": 146,
+   "y": 436
+  },
+  {
+   "h": 26,
+   "t": "Integrated registrations, websites, and check-ins.",
+   "w": 607,
+   "x": 146,
+   "y": 500
+  },
+  {
+   "h": 26,
+   "t": "Smart zoning for access control & personnel deployment.",
+   "w": 709,
+   "x": 146,
+   "y": 577
+  },
+  {
+   "h": 26,
+   "t": "Real time interactive sponsor booths, and interactive floor",
+   "w": 710,
+   "x": 146,
+   "y": 641
+  },
+  {
+   "h": 26,
+   "t": "planner.",
+   "w": 102,
+   "x": 146,
+   "y": 673
+  },
+  {
+   "h": 37,
+   "t": "Impact with Zoho Backstage:",
+   "w": 521,
+   "x": 1037,
+   "y": 388
+  },
+  {
+   "h": 26,
+   "t": "350 check-ins handled per hour/desk.",
+   "w": 468,
+   "x": 1096,
+   "y": 456
+  },
+  {
+   "h": 26,
+   "t": "3,000+ leads captured with real-time lead scanning and floor",
+   "w": 747,
+   "x": 1096,
+   "y": 523
+  },
+  {
+   "h": 26,
+   "t": "plan visibility in 5 hours.",
+   "w": 293,
+   "x": 1096,
+   "y": 556
+  },
+  {
+   "h": 26,
+   "t": "10,000+ connections made on the event app during the",
+   "w": 685,
+   "x": 1096,
+   "y": 624
+  },
+  {
+   "h": 26,
+   "t": "event.",
+   "w": 78,
+   "x": 1096,
+   "y": 657
+  },
+  {
+   "h": 32,
+   "t": "TrustedBy",
+   "w": 165,
+   "x": 82,
+   "y": 937
+  },
+  {
+   "h": 32,
+   "t": "70k+ event organisers from",
+   "w": 421,
+   "x": 82,
+   "y": 983
+  }
+ ],
+ "27": [
+  {
+   "h": 48,
+   "t": "US & Canada",
+   "w": 304,
+   "x": 807,
+   "y": 15
+  },
+  {
+   "h": 37,
+   "t": "Highlights",
+   "w": 188,
+   "x": 90,
+   "y": 120
+  },
+  {
+   "h": 26,
+   "t": "Totalattendees: 19k+",
+   "w": 259,
+   "x": 151,
+   "y": 187
+  },
+  {
+   "h": 26,
+   "t": "Exhibitors: 260+",
+   "w": 202,
+   "x": 151,
+   "y": 230
+  },
+  {
+   "h": 26,
+   "t": "Speaker: 69",
+   "w": 149,
+   "x": 151,
+   "y": 274
+  },
+  {
+   "h": 37,
+   "t": "Highlights",
+   "w": 188,
+   "x": 1036,
+   "y": 120
+  },
+  {
+   "h": 26,
+   "t": "Totalregistrations: 1,400+",
+   "w": 318,
+   "x": 1096,
+   "y": 208
+  },
+  {
+   "h": 26,
+   "t": "Exhibitors: 41",
+   "w": 166,
+   "x": 1096,
+   "y": 251
+  },
+  {
+   "h": 26,
+   "t": "Speakers: 90",
+   "w": 163,
+   "x": 1096,
+   "y": 295
+  },
+  {
+   "h": 37,
+   "t": "Impact with Zoho Backstage:",
+   "w": 521,
+   "x": 90,
+   "y": 358
+  },
+  {
+   "h": 26,
+   "t": "Delivered a seamless event journey that kept 19K+ attendees",
+   "w": 736,
+   "x": 148,
+   "y": 437
+  },
+  {
+   "h": 26,
+   "t": "informed and engaged through a modern website and",
+   "w": 667,
+   "x": 148,
+   "y": 470
+  },
+  {
+   "h": 26,
+   "t": "agenda.",
+   "w": 103,
+   "x": 148,
+   "y": 504
+  },
+  {
+   "h": 26,
+   "t": "Gained real-time visibility into attendee movement through",
+   "w": 725,
+   "x": 148,
+   "y": 568
+  },
+  {
+   "h": 26,
+   "t": "zone-based check-ins.",
+   "w": 277,
+   "x": 148,
+   "y": 600
+  },
+  {
+   "h": 26,
+   "t": "Simplified exhibitor discovery and boosted engagement",
+   "w": 694,
+   "x": 148,
+   "y": 664
+  },
+  {
+   "h": 26,
+   "t": "through interactive listings.",
+   "w": 338,
+   "x": 148,
+   "y": 696
+  },
+  {
+   "h": 37,
+   "t": "Impact with Zoho Backstage:",
+   "w": 521,
+   "x": 1036,
+   "y": 388
+  },
+  {
+   "h": 26,
+   "t": "Streamlined registration with seamless website integration",
+   "w": 721,
+   "x": 1097,
+   "y": 454
+  },
+  {
+   "h": 26,
+   "t": "through embeddablewidgets.",
+   "w": 376,
+   "x": 1097,
+   "y": 486
+  },
+  {
+   "h": 26,
+   "t": "Empowered 41 exhibitors with efficient lead scanning to",
+   "w": 687,
+   "x": 1097,
+   "y": 550
+  },
+  {
+   "h": 26,
+   "t": "capture attendee information on the spot.",
+   "w": 515,
+   "x": 1097,
+   "y": 582
+  },
+  {
+   "h": 26,
+   "t": "Reduced wait times with instant badge printing and",
+   "w": 634,
+   "x": 1097,
+   "y": 646
+  },
+  {
+   "h": 26,
+   "t": "smooth check-ins for attendees.",
+   "w": 398,
+   "x": 1097,
+   "y": 678
+  },
+  {
+   "h": 26,
+   "t": "Kept participants informed and engaged throughouttheir",
+   "w": 709,
+   "x": 1097,
+   "y": 742
+  },
+  {
+   "h": 26,
+   "t": "journey with scheduled email communications.",
+   "w": 585,
+   "x": 1097,
+   "y": 774
+  },
+  {
+   "h": 32,
+   "t": "TrustedBy",
+   "w": 165,
+   "x": 87,
+   "y": 937
+  },
+  {
+   "h": 32,
+   "t": "70k+ event organisers from",
+   "w": 421,
+   "x": 87,
+   "y": 983
+  }
+ ],
+ "28": [
+  {
+   "h": 48,
+   "t": "Europe",
+   "w": 169,
+   "x": 875,
+   "y": 15
+  },
+  {
+   "h": 37,
+   "t": "Highlights",
+   "w": 188,
+   "x": 90,
+   "y": 120
+  },
+  {
+   "h": 26,
+   "t": "Totalattendees: 1,100+",
+   "w": 280,
+   "x": 151,
+   "y": 187
+  },
+  {
+   "h": 26,
+   "t": "High-profile speakers: 12",
+   "w": 303,
+   "x": 151,
+   "y": 230
+  },
+  {
+   "h": 26,
+   "t": "App downloads: 860",
+   "w": 260,
+   "x": 151,
+   "y": 274
+  },
+  {
+   "h": 37,
+   "t": "Highlights",
+   "w": 188,
+   "x": 1036,
+   "y": 120
+  },
+  {
+   "h": 26,
+   "t": "Hosted on Backstage: 250+ events",
+   "w": 426,
+   "x": 1096,
+   "y": 208
+  },
+  {
+   "h": 26,
+   "t": "Totalattendees: 86,500+ across all events",
+   "w": 515,
+   "x": 1096,
+   "y": 251
+  },
+  {
+   "h": 26,
+   "t": "Ticket classes: 15+ per event",
+   "w": 346,
+   "x": 1096,
+   "y": 295
+  },
+  {
+   "h": 37,
+   "t": "Impact with Zoho Backstage:",
+   "w": 521,
+   "x": 90,
+   "y": 358
+  },
+  {
+   "h": 26,
+   "t": "80% event attendee engagementachieved with OOTB",
+   "w": 668,
+   "x": 146,
+   "y": 436
+  },
+  {
+   "h": 26,
+   "t": "app. Global reach with live stream & 30-day session",
+   "w": 630,
+   "x": 146,
+   "y": 469
+  },
+  {
+   "h": 26,
+   "t": "replays.",
+   "w": 97,
+   "x": 146,
+   "y": 503
+  },
+  {
+   "h": 26,
+   "t": "1100+ attendees checked-in within 45 minutes with",
+   "w": 629,
+   "x": 146,
+   "y": 570
+  },
+  {
+   "h": 26,
+   "t": "multi-lane QR code scanning and on-demandbadge",
+   "w": 643,
+   "x": 146,
+   "y": 604
+  },
+  {
+   "h": 26,
+   "t": "printing.",
+   "w": 107,
+   "x": 146,
+   "y": 637
+  },
+  {
+   "h": 26,
+   "t": "Seamless CRM integration for organiser. Empowered",
+   "w": 659,
+   "x": 146,
+   "y": 704
+  },
+  {
+   "h": 26,
+   "t": "sponsors with instant lead capture through badge",
+   "w": 613,
+   "x": 146,
+   "y": 738
+  },
+  {
+   "h": 26,
+   "t": "scanning on the event floor.",
+   "w": 342,
+   "x": 146,
+   "y": 772
+  },
+  {
+   "h": 37,
+   "t": "Impact with Zoho Backstage:",
+   "w": 521,
+   "x": 1036,
+   "y": 381
+  },
+  {
+   "h": 26,
+   "t": "250+ events on a single platform: consistent brandingand",
+   "w": 714,
+   "x": 1096,
+   "y": 454
+  },
+  {
+   "h": 26,
+   "t": "functionality.",
+   "w": 165,
+   "x": 1096,
+   "y": 486
+  },
+  {
+   "h": 26,
+   "t": "15+ ticket classes per event (race mileage): complex",
+   "w": 635,
+   "x": 1096,
+   "y": 550
+  },
+  {
+   "h": 26,
+   "t": "registration & ticketing.",
+   "w": 290,
+   "x": 1096,
+   "y": 582
+  },
+  {
+   "h": 26,
+   "t": "86,500+ registrations: integrated website and ticketing",
+   "w": 679,
+   "x": 1096,
+   "y": 646
+  },
+  {
+   "h": 26,
+   "t": "system with one-click setup.",
+   "w": 349,
+   "x": 1096,
+   "y": 678
+  },
+  {
+   "h": 26,
+   "t": "Reusable website templates: quick deployment and",
+   "w": 637,
+   "x": 1096,
+   "y": 742
+  },
+  {
+   "h": 26,
+   "t": "simplified setup.",
+   "w": 206,
+   "x": 1096,
+   "y": 774
+  },
+  {
+   "h": 32,
+   "t": "TrustedBy",
+   "w": 165,
+   "x": 87,
+   "y": 937
+  },
+  {
+   "h": 32,
+   "t": "70k+ event organisers from",
+   "w": 421,
+   "x": 87,
+   "y": 983
+  }
+ ],
+ "29": [
+  {
+   "h": 48,
+   "t": "ANZ",
+   "w": 100,
+   "x": 909,
+   "y": 15
+  },
+  {
+   "h": 37,
+   "t": "Highlights",
+   "w": 188,
+   "x": 90,
+   "y": 120
+  },
+  {
+   "h": 37,
+   "t": "Highlights",
+   "w": 188,
+   "x": 1036,
+   "y": 120
+  },
+  {
+   "h": 26,
+   "t": "Events hosted: 60+ in 2025",
+   "w": 335,
+   "x": 146,
+   "y": 208
+  },
+  {
+   "h": 26,
+   "t": "Event formats: Virtual, hybrid, and in-person",
+   "w": 540,
+   "x": 146,
+   "y": 251
+  },
+  {
+   "h": 26,
+   "t": "Events run on Backstage: 139+ events",
+   "w": 460,
+   "x": 1096,
+   "y": 208
+  },
+  {
+   "h": 37,
+   "t": "Impact with Zoho Backstage:",
+   "w": 521,
+   "x": 90,
+   "y": 358
+  },
+  {
+   "h": 26,
+   "t": "Managed virtual, hybrid, and in-person events",
+   "w": 561,
+   "x": 146,
+   "y": 435
+  },
+  {
+   "h": 26,
+   "t": "from a single platform across 60+ sessions.",
+   "w": 528,
+   "x": 146,
+   "y": 469
+  },
+  {
+   "h": 26,
+   "t": "Created professional, branded websites for each",
+   "w": 595,
+   "x": 146,
+   "y": 536
+  },
+  {
+   "h": 26,
+   "t": "event to drive attendance.",
+   "w": 324,
+   "x": 146,
+   "y": 569
+  },
+  {
+   "h": 26,
+   "t": "Handled ticketing and registration through an",
+   "w": 561,
+   "x": 146,
+   "y": 636
+  },
+  {
+   "h": 26,
+   "t": "integrated online system.",
+   "w": 313,
+   "x": 146,
+   "y": 670
+  },
+  {
+   "h": 26,
+   "t": "Connected with Salesforce to enable targeted",
+   "w": 566,
+   "x": 146,
+   "y": 737
+  },
+  {
+   "h": 26,
+   "t": "marketing and attendee engagement.",
+   "w": 470,
+   "x": 146,
+   "y": 771
+  },
+  {
+   "h": 37,
+   "t": "Impact with Zoho Backstage:",
+   "w": 521,
+   "x": 1038,
+   "y": 304
+  },
+  {
+   "h": 26,
+   "t": "Streamlined event promotion with a professional,",
+   "w": 604,
+   "x": 1098,
+   "y": 371
+  },
+  {
+   "h": 26,
+   "t": "branded website for each event.",
+   "w": 398,
+   "x": 1098,
+   "y": 403
+  },
+  {
+   "h": 26,
+   "t": "Simplified attendee registration with an",
+   "w": 485,
+   "x": 1098,
+   "y": 467
+  },
+  {
+   "h": 26,
+   "t": "easy-to-use online system.",
+   "w": 325,
+   "x": 1098,
+   "y": 499
+  },
+  {
+   "h": 26,
+   "t": "Managed event capacity efficiently through RSVP",
+   "w": 609,
+   "x": 1098,
+   "y": 563
+  },
+  {
+   "h": 26,
+   "t": "tracking and confirmations.",
+   "w": 343,
+   "x": 1098,
+   "y": 595
+  },
+  {
+   "h": 26,
+   "t": "Delivered a consistent, reliable event experience",
+   "w": 594,
+   "x": 1098,
+   "y": 659
+  },
+  {
+   "h": 26,
+   "t": "across 100+ events with a single platform.",
+   "w": 513,
+   "x": 1098,
+   "y": 691
+  },
+  {
+   "h": 32,
+   "t": "TrustedBy",
+   "w": 165,
+   "x": 87,
+   "y": 937
+  },
+  {
+   "h": 32,
+   "t": "70k+ event organisers from",
+   "w": 421,
+   "x": 87,
+   "y": 983
+  }
+ ],
+ "30": [
+  {
+   "h": 64,
+   "t": "Why Pick us?",
+   "w": 407,
+   "x": 756,
+   "y": 106
+  },
+  {
+   "h": 32,
+   "t": "In-house Experience",
+   "w": 319,
+   "x": 115,
+   "y": 248
+  },
+  {
+   "h": 26,
+   "t": "600+ Zoho Events organised in 2024: conferences, workshops, roadshows.",
+   "w": 938,
+   "x": 166,
+   "y": 325
+  },
+  {
+   "h": 26,
+   "t": "6000+Zoho Events managed over the years: virtual, hybrid, and onsite formats.",
+   "w": 990,
+   "x": 164,
+   "y": 382
+  },
+  {
+   "h": 26,
+   "t": "Shaped by Experience: Every event contributes to our deep",
+   "w": 737,
+   "x": 164,
+   "y": 449
+  },
+  {
+   "h": 26,
+   "t": "understandingof what it takes to deliver success.vents organised in",
+   "w": 837,
+   "x": 164,
+   "y": 481
+  },
+  {
+   "h": 26,
+   "t": "2024: conferences, workshops, roadshows.",
+   "w": 541,
+   "x": 164,
+   "y": 513
+  },
+  {
+   "h": 32,
+   "t": "The Jumpstart Advantage",
+   "w": 396,
+   "x": 98,
+   "y": 649
+  },
+  {
+   "h": 26,
+   "t": "End-to-end Zoho Backstage setup",
+   "w": 417,
+   "x": 167,
+   "y": 726
+  },
+  {
+   "h": 26,
+   "t": "Fully branded event website",
+   "w": 346,
+   "x": 167,
+   "y": 790
+  },
+  {
+   "h": 26,
+   "t": "Premium Online support",
+   "w": 303,
+   "x": 167,
+   "y": 854
+  },
+  {
+   "h": 26,
+   "t": "On-site expert team",
+   "w": 244,
+   "x": 758,
+   "y": 721
+  },
+  {
+   "h": 26,
+   "t": "Event equipment rentals",
+   "w": 300,
+   "x": 758,
+   "y": 785
+  },
+  {
+   "h": 37,
+   "t": "Grounded in Trust",
+   "w": 328,
+   "x": 1301,
+   "y": 204
+  },
+  {
+   "h": 26,
+   "t": "Zoho has been built on values and",
+   "w": 409,
+   "x": 1301,
+   "y": 287
+  },
+  {
+   "h": 26,
+   "t": "convictions. We do not measure our",
+   "w": 434,
+   "x": 1301,
+   "y": 319
+  },
+  {
+   "h": 26,
+   "t": "success in numbers, but the impact we",
+   "w": 479,
+   "x": 1301,
+   "y": 351
+  },
+  {
+   "h": 26,
+   "t": "have had on our employees, their",
+   "w": 404,
+   "x": 1301,
+   "y": 383
+  },
+  {
+   "h": 26,
+   "t": "families, customers, industry,",
+   "w": 350,
+   "x": 1301,
+   "y": 415
+  },
+  {
+   "h": 26,
+   "t": "ecosystem and the local communities.",
+   "w": 464,
+   "x": 1301,
+   "y": 447
+  },
+  {
+   "h": 26,
+   "t": "Sridhar Vembu",
+   "w": 195,
+   "x": 1301,
+   "y": 543
+  },
+  {
+   "h": 26,
+   "t": "Chief Scientist &",
+   "w": 199,
+   "x": 1301,
+   "y": 575
+  },
+  {
+   "h": 26,
+   "t": "Co-founder, Zoho",
+   "w": 216,
+   "x": 1301,
+   "y": 607
+  }
+ ],
+ "31": [
+  {
+   "h": 117,
+   "t": "Questions",
+   "w": 595,
+   "x": 355,
+   "y": 465
+  },
+  {
+   "h": 37,
+   "t": "sales@zohobackstage.com",
+   "w": 504,
+   "x": 355,
+   "y": 585
+  }
+ ]
+}

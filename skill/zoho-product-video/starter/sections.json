@@ -1,0 +1,11 @@
+{
+  "final": "product-video",
+  "music": null,
+  "musicVolume": 0.16,
+  "musicTrim": 0,
+  "musicOpen": 0.38,
+  "musicOpenAt": null,
+  "sections": [
+    { "id": "Example", "file": "01-example", "status": "starter example" }
+  ]
+}

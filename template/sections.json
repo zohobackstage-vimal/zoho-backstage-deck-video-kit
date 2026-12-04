@@ -1,0 +1,40 @@
+{
+  "final": "zoho-backstage-sales-deck",
+  "music": null,
+  "musicVolume": 0.16,
+  "musicTrim": 0,
+  "musicOpen": 0.38,
+  "musicOpenAt": null,
+  "sections": [
+    {
+      "id": "Ch1",
+      "file": "01-zoho",
+      "status": "final voice in; cursor highlights, re-rendering"
+    },
+    {
+      "id": "Ch2",
+      "file": "02-events",
+      "status": "final voice in; cursor highlights, re-rendering"
+    },
+    {
+      "id": "Ch3",
+      "file": "03-product",
+      "status": "final voice in; cursor highlights, re-rendering"
+    },
+    {
+      "id": "Ch4",
+      "file": "04-modules",
+      "status": "final voice in; cursor highlights, re-rendering"
+    },
+    {
+      "id": "Ch5",
+      "file": "05-proof",
+      "status": "final voice in; cursor highlights, re-rendering"
+    },
+    {
+      "id": "Outro",
+      "file": "06-outro",
+      "status": "final voice in; cursor highlights, re-rendering"
+    }
+  ]
+}
